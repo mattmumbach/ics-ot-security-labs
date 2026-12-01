@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 .lab-env
 out/
+
+# Private - working files, never published
+CLAUDE.md
+HANDOFF.md
+notes/
+plans/
