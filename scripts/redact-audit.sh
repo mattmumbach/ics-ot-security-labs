@@ -162,7 +162,7 @@ if (( blocks > 0 )); then
 
 BLOCKED: $blocks match(es) must be redacted before this can be committed.
 
-Account ids and ARNs:      s/582257684827/58********27/g
+Account ids and ARNs:      s/<12-digit-account-id>/58********27/g
 Emails:                    replace with a role address or remove the field
 Access keys:               delete the credential, never store a redacted copy
 Local paths:               s|/Users/[user]|~|  or strip from the evidence line
